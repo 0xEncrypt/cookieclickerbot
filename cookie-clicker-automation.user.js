@@ -175,7 +175,7 @@
                 for (let i in Game.Objects) {
                     let object = Game.Objects[i];
                     if (object.level < 10 && Game.lumps >= object.level + 1) {
-                        Game.Objects[i].upgrade();
+                        Game.Objects[i].levelUp();
                         console.log("Upgraded building with sugar lump: " + object.name);
                     }
                 }
